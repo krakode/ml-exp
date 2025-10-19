@@ -1,0 +1,10 @@
+transformers
+peft
+datasets
+vertex-pipelines-utils==20250506.0658.11
+sentencepiece
+bitsandbytes
+accelerate
+tensorboard
+tensorflow-cpu
+pydantic

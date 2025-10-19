@@ -1,0 +1,51 @@
+{"input":"How much did I spend on groceries last month?","output":"<json>\n{\"tool\":\"get_categories\",\"arguments\":{\"date_expression\":\"last month\",\"categories\":[\"GROCERIES\"],\"direction\":\"OUT\"}}\n</json>"}
+{"input":"Total spend this week please","output":"<json>\n{\"tool\":\"get_total_spend\",\"arguments\":{\"date_expression\":\"this week\"}}\n</json>"}
+{"input":"Breakdown for restaurants and entertainment for the past 30 days","output":"<json>\n{\"tool\":\"get_categories\",\"arguments\":{\"date_expression\":\"last 30 days\",\"categories\":[\"RESTAURANTS\",\"ENTERTAINMENT\"],\"direction\":\"OUT\"}}\n</json>"}
+{"input":"Refunds I received last month","output":"<json>\n{\"tool\":\"get_categories\",\"arguments\":{\"date_expression\":\"last month\",\"categories\":[\"OTHER\"],\"direction\":\"IN\"}}\n</json>"}
+{"input":"How much did I spend at Amazon in January?","output":"<json>\n{\"tool\":\"get_merchants\",\"arguments\":{\"merchants\":[\"Amazon\"],\"time_expression\":\"January\"}}\n</json>"}
+{"input":"Show my spending at Uber and Lyft last week","output":"<json>\n{\"tool\":\"get_merchants\",\"arguments\":{\"merchants\":[\"Uber\",\"Lyft\"],\"time_expression\":\"last week\"}}\n</json>"}
+{"input":"What did I spend overall yesterday?","output":"<json>\n{\"tool\":\"get_total_spend\",\"arguments\":{\"date_expression\":\"yesterday\"}}\n</json>"}
+{"input":"Groceries and utilities for this month so far","output":"<json>\n{\"tool\":\"get_categories\",\"arguments\":{\"date_expression\":\"this month\",\"categories\":[\"GROCERIES\",\"UTILITIES\"],\"direction\":\"OUT\"}}\n</json>"}
+{"input":"How can I save more money every month?","output":"<json>\n{\"tool\":\"handle_unsupported_queries\",\"arguments\":{\"error_type\":\"FINANCIAL_ADVICE\"}}\n</json>"}
+{"input":"What's the meaning of life?","output":"<json>\n{\"tool\":\"handle_unsupported_queries\",\"arguments\":{\"error_type\":\"UNCLASSIFIABLE\"}}\n</json>"}
+{"input":"Spending at Starbucks over the last 90 days","output":"<json>\n{\"tool\":\"get_merchants\",\"arguments\":{\"merchants\":[\"Starbucks\"],\"time_expression\":\"last 90 days\"}}\n</json>"}
+{"input":"How much have I earned this week?","output":"<json>\n{\"tool\":\"get_categories\",\"arguments\":{\"date_expression\":\"this week\",\"categories\":[\"OTHER\"],\"direction\":\"IN\"}}\n</json>"}
+{"input":"Total I've spent since January 1st","output":"<json>\n{\"tool\":\"get_total_spend\",\"arguments\":{\"date_expression\":\"since January 1\"}}\n</json>"}
+{"input":"Transport and shopping spend last weekend","output":"<json>\n{\"tool\":\"get_categories\",\"arguments\":{\"date_expression\":\"last weekend\",\"categories\":[\"TRANSPORT\",\"SHOPPING\"],\"direction\":\"OUT\"}}\n</json>"}
+{"input":"How much did I spend at Whole Foods this month?","output":"<json>\n{\"tool\":\"get_merchants\",\"arguments\":{\"merchants\":[\"Whole Foods\"],\"time_expression\":\"this month\"}}\n</json>"}
+{"input":"Utilities spend in Q1 2024","output":"<json>\n{\"tool\":\"get_categories\",\"arguments\":{\"date_expression\":\"Q1 2024\",\"categories\":[\"UTILITIES\"],\"direction\":\"OUT\"}}\n</json>"}
+{"input":"Show me everything I spent on rent last month","output":"<json>\n{\"tool\":\"get_categories\",\"arguments\":{\"date_expression\":\"last month\",\"categories\":[\"RENT\"],\"direction\":\"OUT\"}}\n</json>"}
+{"input":"Entertainment and travel spending year to date","output":"<json>\n{\"tool\":\"get_categories\",\"arguments\":{\"date_expression\":\"year to date\",\"categories\":[\"ENTERTAINMENT\",\"TRAVEL\"],\"direction\":\"OUT\"}}\n</json>"}
+{"input":"What did I spend at Tesco and Sainsbury's last month?","output":"<json>\n{\"tool\":\"get_merchants\",\"arguments\":{\"merchants\":[\"Tesco\",\"Sainsbury's\"],\"time_expression\":\"last month\"}}\n</json>"}
+{"input":"How much in total did I spend today?","output":"<json>\n{\"tool\":\"get_total_spend\",\"arguments\":{\"date_expression\":\"today\"}}\n</json>"}
+{"input":"Show health and shopping expenses over the last two weeks","output":"<json>\n{\"tool\":\"get_categories\",\"arguments\":{\"date_expression\":\"last 2 weeks\",\"categories\":[\"HEALTH\",\"SHOPPING\"],\"direction\":\"OUT\"}}\n</json>"}
+{"input":"I got a refund from Apple yesterday, list my incoming amounts this week","output":"<json>\n{\"tool\":\"get_categories\",\"arguments\":{\"date_expression\":\"this week\",\"categories\":[\"OTHER\"],\"direction\":\"IN\"}}\n</json>"}
+{"input":"Spending at McDonald's this weekend","output":"<json>\n{\"tool\":\"get_merchants\",\"arguments\":{\"merchants\":[\"McDonald's\"],\"time_expression\":\"this weekend\"}}\n</json>"}
+{"input":"All-time total spend","output":"<json>\n{\"tool\":\"get_total_spend\",\"arguments\":{\"date_expression\":\"all time\"}}\n</json>"}
+{"input":"How much was spent on restaurants since June?","output":"<json>\n{\"tool\":\"get_categories\",\"arguments\":{\"date_expression\":\"since June\",\"categories\":[\"RESTAURANTS\"],\"direction\":\"OUT\"}}\n</json>"}
+{"input":"Advise me on budgeting please","output":"<json>\n{\"tool\":\"handle_unsupported_queries\",\"arguments\":{\"error_type\":\"FINANCIAL_ADVICE\"}}\n</json>"}
+{"input":"What did I spend at Netflix last quarter?","output":"<json>\n{\"tool\":\"get_merchants\",\"arguments\":{\"merchants\":[\"Netflix\"],\"time_expression\":\"last quarter\"}}\n</json>"}
+{"input":"Total spent over the previous quarter","output":"<json>\n{\"tool\":\"get_total_spend\",\"arguments\":{\"date_expression\":\"previous quarter\"}}\n</json>"}
+{"input":"Groceries, restaurants, and health in the last 7 days","output":"<json>\n{\"tool\":\"get_categories\",\"arguments\":{\"date_expression\":\"last 7 days\",\"categories\":[\"GROCERIES\",\"RESTAURANTS\",\"HEALTH\"],\"direction\":\"OUT\"}}\n</json>"}
+{"input":"How much was incoming last month?","output":"<json>\n{\"tool\":\"get_categories\",\"arguments\":{\"date_expression\":\"last month\",\"categories\":[\"OTHER\"],\"direction\":\"IN\"}}\n</json>"}
+{"input":"Show me what I spent at Deliveroo and Just Eat since May","output":"<json>\n{\"tool\":\"get_merchants\",\"arguments\":{\"merchants\":[\"Deliveroo\",\"Just Eat\"],\"time_expression\":\"since May\"}}\n</json>"}
+{"input":"Summarize my money stuff","output":"<json>\n{\"tool\":\"handle_unsupported_queries\",\"arguments\":{\"error_type\":\"UNCLASSIFIABLE\"}}\n</json>"}
+{"input":"What did I spend on transport yesterday and today?","output":"<json>\n{\"tool\":\"get_categories\",\"arguments\":{\"date_expression\":\"yesterday and today\",\"categories\":[\"TRANSPORT\"],\"direction\":\"OUT\"}}\n</json>"}
+{"input":"Show transactions at Apple and Google last 14 days","output":"<json>\n{\"tool\":\"get_merchants\",\"arguments\":{\"merchants\":[\"Apple\",\"Google\"],\"time_expression\":\"last 14 days\"}}\n</json>"}
+{"input":"Total spend for February 2024","output":"<json>\n{\"tool\":\"get_total_spend\",\"arguments\":{\"date_expression\":\"February 2024\"}}\n</json>"}
+{"input":"How much went to utilities and rent in March?","output":"<json>\n{\"tool\":\"get_categories\",\"arguments\":{\"date_expression\":\"March\",\"categories\":[\"UTILITIES\",\"RENT\"],\"direction\":\"OUT\"}}\n</json>"}
+{"input":"Money I got back this month (refunds)","output":"<json>\n{\"tool\":\"get_categories\",\"arguments\":{\"date_expression\":\"this month\",\"categories\":[\"OTHER\"],\"direction\":\"IN\"}}\n</json>"}
+{"input":"How much did I spend at IKEA last month?","output":"<json>\n{\"tool\":\"get_merchants\",\"arguments\":{\"merchants\":[\"IKEA\"],\"time_expression\":\"last month\"}}\n</json>"}
+{"input":"Restaurants and shopping YTD","output":"<json>\n{\"tool\":\"get_categories\",\"arguments\":{\"date_expression\":\"year to date\",\"categories\":[\"RESTAURANTS\",\"SHOPPING\"],\"direction\":\"OUT\"}}\n</json>"}
+{"input":"What's my total outflow last weekend?","output":"<json>\n{\"tool\":\"get_total_spend\",\"arguments\":{\"date_expression\":\"last weekend\"}}\n</json>"}
+{"input":"Track my tube and bus costs in the last 3 days","output":"<json>\n{\"tool\":\"get_categories\",\"arguments\":{\"date_expression\":\"last 3 days\",\"categories\":[\"TRANSPORT\"],\"direction\":\"OUT\"}}\n</json>"}
+{"input":"How much at ASDA and Morrisons in the past week?","output":"<json>\n{\"tool\":\"get_merchants\",\"arguments\":{\"merchants\":[\"ASDA\",\"Morrisons\"],\"time_expression\":\"past week\"}}\n</json>"}
+{"input":"All shopping since the start of the year","output":"<json>\n{\"tool\":\"get_categories\",\"arguments\":{\"date_expression\":\"since start of year\",\"categories\":[\"SHOPPING\"],\"direction\":\"OUT\"}}\n</json>"}
+{"input":"Tell me how to invest my savings","output":"<json>\n{\"tool\":\"handle_unsupported_queries\",\"arguments\":{\"error_type\":\"FINANCIAL_ADVICE\"}}\n</json>"}
+{"input":"Meaning of life?","output":"<json>\n{\"tool\":\"handle_unsupported_queries\",\"arguments\":{\"error_type\":\"UNCLASSIFIABLE\"}}\n</json>"}
+{"input":"How much did I spend at Shell and BP last month?","output":"<json>\n{\"tool\":\"get_merchants\",\"arguments\":{\"merchants\":[\"Shell\",\"BP\"],\"time_expression\":\"last month\"}}\n</json>"}
+{"input":"Show me healthcare and travel over the past quarter","output":"<json>\n{\"tool\":\"get_categories\",\"arguments\":{\"date_expression\":\"past quarter\",\"categories\":[\"HEALTH\",\"TRAVEL\"],\"direction\":\"OUT\"}}\n</json>"}
+{"input":"Total I've spent in the last 6 months","output":"<json>\n{\"tool\":\"get_total_spend\",\"arguments\":{\"date_expression\":\"last 6 months\"}}\n</json>"}
+{"input":"How much did I spend on entertainment last night?","output":"<json>\n{\"tool\":\"get_categories\",\"arguments\":{\"date_expression\":\"last night\",\"categories\":[\"ENTERTAINMENT\"],\"direction\":\"OUT\"}}\n</json>"}
+{"input":"Spending at Curry's and John Lewis this quarter","output":"<json>\n{\"tool\":\"get_merchants\",\"arguments\":{\"merchants\":[\"Curry's\",\"John Lewis\"],\"time_expression\":\"this quarter\"}}\n</json>"}
+{"input":"Income this quarter","output":"<json>\n{\"tool\":\"get_categories\",\"arguments\":{\"date_expression\":\"this quarter\",\"categories\":[\"OTHER\"],\"direction\":\"IN\"}}\n</json>"}
